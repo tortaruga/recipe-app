@@ -12,11 +12,31 @@
 <style>
     img {
         width: 100%;
+        border-radius: .2rem;
     }
 
     .recipe-card {
-        width: 310px;
-        border: 1px solid grey;
         border-radius: .3rem;
+        background-color: #464646;
+        padding: .5rem;
+        flex-basis: 100px;
+        flex-shrink: 1;
+        max-width: 300px;
     }
+
+    a {
+        color: whitesmoke;
+        text-decoration: none;
+        transition: .3s; 
+    } 
+
+    a:hover {
+        transform: scale(1.01);
+        color: gold;
+    }
+
+    h1 {
+        font-size: 1rem; 
+    }
+
 </style>

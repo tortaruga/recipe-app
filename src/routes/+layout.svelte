@@ -1,16 +1,20 @@
 <script>
 	import favicon from '$lib/assets/favicon.svg';
+  import Footer from '$lib/Footer.svelte';
+  import Nav from '$lib/Nav.svelte';
+  import '../styles.css';
 
 	let { children } = $props();
 </script>
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Home Chef | Browse Hundreds of Recipes!</title>
 </svelte:head>
 
 
-<nav>this is a nav</nav>
+<Nav />
 
 {@render children()}
 
-<footer>this is a footer</footer>
+<Footer />
