@@ -9,6 +9,8 @@
         border-radius: 0 0 1rem 1rem;
         padding: 3rem 1rem 1rem;
         margin-bottom: 3rem;
+        align-items: center;
+        justify-content: space-around;
     }
 
     .recipe-name {
@@ -16,14 +18,22 @@
         margin-bottom: 0;
     }
 
-    .image, .info {
+    .image {
         flex-basis: 0;
         flex-grow: 1;
+        max-width: 600px;
+    }
+
+    .info {
+        flex-basis: 600px;
+        flex-grow: 1;
+        max-width: 800px;
     }
 
     .recipe-img {
         border-radius: .5rem;
-        max-width: 600px;
+        max-width: 100%;
+        min-width: 280px;
     }
 
     .tags {

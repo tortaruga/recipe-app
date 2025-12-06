@@ -31,4 +31,9 @@
         color: goldenrod;
     }
 
+    @media screen and (min-width: 1500px) {
+        h1 {
+            font-size: 4.5rem;
+        }
+    }
 </style>
