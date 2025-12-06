@@ -1,0 +1,164 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+.category-btn {
+  padding: 1rem;
+  margin: 0.25rem;
+  border: 1px solid gray;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  background-color: transparent;
+  width: 300px;
+  flex-shrink: 1;
+  flex-basis: 200px;
+  flex-grow: 1;
+  font-family: inherit;
+  color: inherit;
+  min-height: 60px;
+  margin-inline: 0;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.category-btn:hover {
+  transform: scale(1.02);
+  background-color: goldenrod;
+  color: #212121;
+}
+
+.category-img {
+  width: 50%;
+  position: absolute;
+  left: -20%;
+  top: 10%;
+}
+
+.details {
+  color: whitesmoke;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  max-width: 1500px;
+  margin-inline: auto;
+  background-color: #323232;
+  border-radius: 0 0 1rem 1rem;
+  padding: 3rem 1rem 1rem;
+  margin-bottom: 3rem;
+}
+
+.recipe-name {
+  color: gold;
+  margin-bottom: 0;
+}
+
+.image, .info {
+  flex-basis: 0;
+  flex-grow: 1;
+}
+
+.recipe-img {
+  border-radius: 0.5rem;
+  max-width: 600px;
+}
+
+.tags {
+  display: flex;
+  gap: 1rem;
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: gray;
+}
+
+.tags p {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.instructions {
+  font-size: 0.9rem;
+  letter-spacing: 0.02rem;
+  line-height: 1.2rem;
+  background-color: papayawhip;
+  color: #212121;
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+  margin-block: 1.5rem;
+}
+
+.ingredients {
+  font-size: 0.9rem;
+  background-color: rgba(255, 245, 237, 0.988);
+  color: #212121;
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+  margin-block: 1.5rem;
+}
+
+.icon {
+  width: 1.3rem;
+}
+
+.side-bar {
+  flex-basis: 0;
+  flex-grow: 1;
+  margin-block: 3rem;
+  color: whitesmoke;
+}
+.side-bar h2 {
+  margin-block: 0rem 1rem;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.main-content {
+  flex-grow: 3;
+  flex-basis: 0;
+  margin-block: 3rem;
+}
+
+.recipes {
+  margin-block: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+}
+
+#show-more {
+  display: block;
+  margin-inline: auto;
+  border-radius: 1rem;
+  background-color: gold;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+#show-more:hover {
+  background-color: rgb(255, 197, 51);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: montserrat, sans-serif;
+  padding: 0.5rem;
+  background-color: #212121;
+}/*# sourceMappingURL=styles.css.map */

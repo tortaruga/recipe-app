@@ -1,8 +1,8 @@
 <script>
-	import favicon from '$lib/assets/favicon.svg';
+  import favicon from '$lib/assets/favicon.svg';
   import Footer from '$lib/Footer.svelte';
   import Nav from '$lib/Nav.svelte';
-  import '../styles.css';
+  import '../styles/styles.css';
 
 	let { children } = $props();
 </script>

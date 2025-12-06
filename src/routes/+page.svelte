@@ -6,7 +6,7 @@
     export let data;
 
     let featured = data.desserts.slice(0, 9);
-    let visible = 9;
+    let visible= 9;
     let searchQuery = '';
 
     async function fetchRecipes(category) {
@@ -14,7 +14,7 @@
         const json = await res.json(); 
         featured = json.meals;
 
-        visible = 9;
+        resetVisible(9);
     }
 
     function showMore() {
@@ -27,7 +27,11 @@
         const json = await res.json();
         featured = json.meals || [];
 
-        visible = 9;
+        resetVisible(9);
+    }
+
+    function resetVisible(n) {
+        visible = n;
     }
 </script>
 
@@ -65,36 +69,6 @@
 </main>
 
 <style>
-    .side-bar {
-        flex-basis: 0;
-        flex-grow: 1; 
-        margin-block: 3rem;
-        color: whitesmoke;
-
-        h2 {
-            margin-block: 0rem 1rem;
-        }
-    }
-
-    .categories {
-        display: flex;
-        flex-wrap: wrap;
-        gap: .5rem;
-    }
-
-    main {
-        display: flex;
-        flex-wrap: wrap;  
-        gap: 1rem;
-        max-width: 1400px;
-        margin: auto
-    }
-
-    .main-content {
-        flex-grow: 3;
-        flex-basis: 0;
-        margin-block: 3rem;
-    }
 
     label {
         border: 1px solid grey;
@@ -122,28 +96,5 @@
         background-color: transparent;
         color: gold;
         outline: none;
-    }
-
-    .recipes {
-        margin-block: 2rem;
-        display: flex;
-        gap: 1rem;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: stretch;
-    }
-
-    #show-more {
-        display: block;
-        margin-inline: auto;
-        border-radius: 1rem;
-        background-color: gold;
-        border: none;
-        padding: .5rem 1rem;
-        cursor: pointer;
-    }
-
-    #show-more:hover {
-        background-color: rgb(255, 197, 51);
     }
 </style>
