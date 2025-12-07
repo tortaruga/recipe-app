@@ -1,38 +1,19 @@
-# sv
+## overview
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Recipe application inspired in [this challenge](https://devchallenges.io/challenge/recipe-page-homechef).
+This is part of my journey of learning Svelte: I wanted to try a beginner-friendly project, but that would also let me explore Svelte's functionalities more.
 
-## Creating a project
+The application uses [theMealDB] to fetch and display recipes. The user can filter the recipes by category, or search for recipes by name.
 
-If you're seeing this, you've probably already done this step. Congrats!
+### built with
 
-```sh
-# create a new project in the current directory
-npx sv create
+- Svelte (SvelteKit)
+- Sass
 
-# create a new project in my-app
-npx sv create my-app
-```
+### features
 
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+- view a list of desserts by default
+- filter recipes shown by category 
+- use the "show more" button to show all recipes for the selected category
+- navigate to detail page by clicking on recipe card
+- detail page includes ingredients, instructions, place of origin and link to youtube video
