@@ -1,0 +1,23 @@
+.error {
+    background-color: #484848;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-block: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    margin-inline: auto;
+    width: 100%;
+    color: whitesmoke;
+    max-width: 1400px;
+    flex-direction: column;
+
+    img {
+        width: 1.7rem;
+    }
+    
+    h1 {
+        font-size: 1.3rem;
+    }
+}

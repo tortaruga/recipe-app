@@ -3,6 +3,7 @@
     import CategoryBtn from "$lib/CategoryBtn.svelte";
     import RecipeCard from "$lib/RecipeCard.svelte";
     import searchIcon from '$lib/assets/search.svg';
+    import errorIcon from '$lib/assets/error.svg';
     export let data;
 
     let featured = data.desserts.slice(0, 9);
@@ -23,11 +24,18 @@
 
     async function searchRecipe() {
         if (!searchQuery) return;
+        try {
         const res = await fetch(`https://www.themealdb.com/api/json/v1/1/search.php?s=${searchQuery}`);
         const json = await res.json();
         featured = json.meals || [];
-
+        
         resetVisible(9);
+
+        } catch(error) {
+            console.log('error: ', error);
+            featured = null; 
+        }
+       
     }
 
     function resetVisible(n) {
@@ -38,7 +46,14 @@
 <Header />
 
 <main>
-    <div class="side-bar">
+    {#if data.error}
+        <div class="error">
+            <img src={errorIcon} alt="sad face">
+            <h1>Sorry, we couldn't load the recipes. Try again later.</h1>
+        </div>
+
+        {:else}
+        <div class="side-bar">
         <!-- categories -->
         <h2>Categories</h2>
         <section class="categories">
@@ -52,20 +67,28 @@
         <!-- search -->
         <label for="search-input">
             <img src={searchIcon} alt="magnifying glass">
-            <input bind:value={searchQuery} type="text" id="search-input" placeholder="search for recipe" on:change={searchRecipe()}>
+            <input bind:value={searchQuery} type="text" id="search-input" placeholder="search for recipe" on:change={searchRecipe}>
         </label>
 
         <!-- recipes -->
          <section class="recipes">
-            {#each featured.slice(0, visible) as recipe}
-              <RecipeCard {recipe} />
-            {/each}
+            {#if featured.length === 0} 
+              <p>Sorry, no matching recipes found</p>
+              {:else if !featured}
+              <p>Oops, there seems to be an issue... Try again later</p>
+              {:else} 
+               {#each featured.slice(0, visible) as recipe}
+                <RecipeCard {recipe} />
+               {/each}
+            {/if}
          </section>
 
-         {#if visible < featured.length}
+         {#if featured && visible < featured.length}
             <button on:click={showMore} id="show-more">show more</button>
          {/if}
     </div>
+    {/if}
+
 </main>
 
 <style>
@@ -96,5 +119,11 @@
         background-color: transparent;
         color: gold;
         outline: none;
+    }
+
+    p {
+        color: rgb(149, 149, 149);
+        font-size: .9rem;
+        margin-top: 4rem;
     }
 </style>

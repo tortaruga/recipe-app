@@ -6,6 +6,7 @@
     import youtubeIcon from '$lib/assets/youtube.svg';
     import ingredientsIcon from '$lib/assets/ingredients.svg';
     import instructionsIcon from '$lib/assets/instructions.svg';
+    import errorIcon from '$lib/assets/error.svg';
     
     const ingredients = {};
 
@@ -17,7 +18,14 @@
 
 </script>
 
-<section class="details">
+
+ <section class="details">
+{#if data.error}
+    <div class="error">
+            <img src={errorIcon} alt="sad face">
+            <h1>Sorry, we couldn't load the recipes. Try again later.</h1>
+    </div>
+    {:else}
     <div class="image">
       <img class="recipe-img" src={data.recipe.strMealThumb} alt={data.recipe.strMeal}>
       <a href={data.recipe.strYoutube} target="_blank"><img src={youtubeIcon} alt="youtube icon"> Check the recipe on youtube!</a>
@@ -48,8 +56,8 @@
  
     </div>
     
-</section>
-
+    {/if}
+    </section>
 
 <style>
     

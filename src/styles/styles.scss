@@ -1,6 +1,7 @@
 @use '_categoryBtn.scss';
 @use '_detailPage.scss';
 @use '_mainPage.scss';
+@use '_error.scss';
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
@@ -14,3 +15,4 @@ body {
     padding: .5rem;
     background-color: #212121; 
 }
+
