@@ -22,6 +22,7 @@ The application uses [theMealDB](https://www.themealdb.com/api.php) to fetch and
 ### Tech Stack
 
 - Svelte (SvelteKit)
+- Javascript
 - Sass
 - [theMealDB API](https://www.themealdb.com/api.php)
 
