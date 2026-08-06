@@ -35,39 +35,37 @@
 
 .details {
   color: whitesmoke;
-  display: flex;
-  gap: 2rem;
-  flex-wrap: wrap;
-  max-width: 1500px;
+  display: grid;
+  grid-template-columns: 40% calc(60% - 1rem);
+  gap: 1rem;
+  max-width: 1300px;
   margin-inline: auto;
-  background-color: #323232;
   border-radius: 0 0 1rem 1rem;
-  padding: 3rem 1rem 1rem;
+  padding: 3rem 0.5rem 1rem;
   margin-bottom: 3rem;
-  align-items: center;
-  justify-content: space-around;
+  justify-items: center;
 }
 
 .recipe-name {
-  color: gold;
+  color: goldenrod;
   margin-bottom: 0;
+  text-align: center;
 }
 
 .image {
-  flex-basis: 0;
-  flex-grow: 1;
-  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 8rem;
 }
 
 .info {
-  flex-basis: 600px;
-  flex-grow: 1;
   max-width: 800px;
 }
 
 .recipe-img {
   border-radius: 0.5rem;
-  max-width: 100%;
+  max-width: 650px;
   min-width: 280px;
 }
 
@@ -77,6 +75,8 @@
   font-weight: bold;
   font-size: 0.85rem;
   color: gray;
+  justify-content: center;
+  margin-top: 1rem;
 }
 
 .tags p {
@@ -86,27 +86,85 @@
 }
 
 .instructions {
-  font-size: 0.9rem;
   letter-spacing: 0.02rem;
-  line-height: 1.2rem;
-  background-color: papayawhip;
-  color: #212121;
-  padding: 0.5rem 1rem;
+  color: whitesmoke;
+  line-height: 1.6;
+  padding: 0.5rem;
   border-radius: 0.3rem;
   margin-block: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 80%;
+  margin-inline: auto;
+}
+.instructions ul {
+  padding-left: 0;
+  list-style-type: none;
 }
 
 .ingredients {
-  font-size: 0.9rem;
-  background-color: rgba(255, 245, 237, 0.988);
-  color: #212121;
+  background-color: #464646;
+  color: whitesmoke;
   padding: 0.5rem 1rem;
   border-radius: 0.3rem;
   margin-block: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 80%;
+  margin-inline: auto;
+}
+.ingredients ul {
+  width: 100%;
+  list-style-type: disc;
+  padding-left: 0;
+}
+.ingredients li {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+}
+.ingredients li span:nth-of-type(2) {
+  text-align: end;
 }
 
 .icon {
   width: 1.3rem;
+}
+
+.youtube-link {
+  border: 1px solid goldenrod;
+  padding: 1rem 1.3rem;
+  width: -moz-max-content;
+  width: max-content;
+  margin-inline: auto;
+  transition: 0.2s;
+}
+.youtube-link:hover {
+  background-color: goldenrod;
+  color: #212121;
+}
+
+@media screen and (max-width: 1000px) {
+  .details {
+    display: block;
+    font-size: 0.9rem;
+  }
+  .recipe-img {
+    width: 80%;
+    max-width: 320px;
+  }
+  .image {
+    padding-block: 1rem;
+  }
+  .ingredients,
+  .instructions {
+    max-width: 100%;
+  }
+}
+.header-wrap {
+  padding: 0.5rem;
 }
 
 .side-bar {
@@ -130,7 +188,9 @@ main {
   flex-wrap: wrap;
   gap: 1rem;
   max-width: 1400px;
+  padding: 0.5rem;
   margin: auto;
+  min-height: 80vh;
 }
 
 .main-content {
@@ -191,6 +251,5 @@ main {
 body {
   margin: 0;
   font-family: montserrat, sans-serif;
-  padding: 0.5rem;
   background-color: #212121;
 }/*# sourceMappingURL=styles.css.map */

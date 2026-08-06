@@ -22,6 +22,7 @@
         flex-basis: 100px;
         flex-shrink: 1;
         max-width: 300px;
+        overflow: hidden;
     }
 
     a {

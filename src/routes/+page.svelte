@@ -1,4 +1,5 @@
 <script>
+    import Nav from "$lib/Nav.svelte";
     import Header from "$lib/Header.svelte";
     import CategoryBtn from "$lib/CategoryBtn.svelte";
     import RecipeCard from "$lib/RecipeCard.svelte";
@@ -43,7 +44,10 @@
     }
 </script>
 
-<Header />
+<div class="header-wrap">
+  <Nav />
+  <Header />
+</div>
 
 <main>
     {#if data.error}
@@ -92,7 +96,6 @@
 </main>
 
 <style>
-
     label {
         border: 1px solid grey;
         border-radius: 1rem;

@@ -13,8 +13,6 @@
 </svelte:head>
 
 
-<Nav />
-
 {@render children()}
 
 <Footer />

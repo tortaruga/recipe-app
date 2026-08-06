@@ -7,7 +7,8 @@
     function handleClick() {
         dispatch('select', category.strCategory);
     }
-</script>
+
+</script> 
 
 <input type="radio" name="category" id={category.strCategory} on:change={handleClick}>
 <label for={category.strCategory} class="category-btn">
